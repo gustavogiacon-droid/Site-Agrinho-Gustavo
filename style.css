@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header{
+    background-color: #2e8b57;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav{
+    margin-top: 15px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #c7ffd8;
+}
+
+.banner{
+    background-image: url('imagens/banner.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    height: 350px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+.banner h2{
+    font-size: 40px;
+}
+
+.conteudo{
+    padding: 40px;
+    text-align: center;
+}
+
+.conteudo h2{
+    margin-bottom: 20px;
+    color: #2e8b57;
+}
+
+.imagem{
+    width: 400px;
+    max-width: 90%;
+    border-radius: 10px;
+    margin: 20px 0;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card{
+    background-color: white;
+    width: 280px;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3{
+    margin-top: 15px;
+    color: #2e8b57;
+}
+
+.card p{
+    margin-top: 10px;
+}
+
+button{
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    background-color: #2e8b57;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover{
+    background-color: #246b45;
+}
+
+#mensagem{
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+footer{
+    background-color: #2e8b57;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
